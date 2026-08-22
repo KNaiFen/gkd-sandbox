@@ -1,0 +1,13 @@
+name: GKD Canary
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  canary:
+    name: GKD Canary
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -f canary.json
